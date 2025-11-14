@@ -1,0 +1,460 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.application\\usecases\\registerorderusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|solutionrelative:foodtrack.application\\usecases\\registerorderusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BE8D03-EF54-4D03-8129-5E3211F2CAA7}|FoodTrack.Api1\\FoodTrack.Api1.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.api1\\controllers\\foodtruckcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BE8D03-EF54-4D03-8129-5E3211F2CAA7}|FoodTrack.Api1\\FoodTrack.Api1.csproj|solutionrelative:foodtrack.api1\\controllers\\foodtruckcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BE8D03-EF54-4D03-8129-5E3211F2CAA7}|FoodTrack.Api1\\FoodTrack.Api1.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.api1\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BE8D03-EF54-4D03-8129-5E3211F2CAA7}|FoodTrack.Api1\\FoodTrack.Api1.csproj|solutionrelative:foodtrack.api1\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.application\\usecases\\listordersbyfoodtruckusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|solutionrelative:foodtrack.application\\usecases\\listordersbyfoodtruckusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.application\\usecases\\updateorderstatususecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|solutionrelative:foodtrack.application\\usecases\\updateorderstatususecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F0A3CF-5F37-4C69-A949-7E47F6E3BDA6}|FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.infrastructure\\repositories\\inmemoryeventlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6F0A3CF-5F37-4C69-A949-7E47F6E3BDA6}|FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj|solutionrelative:foodtrack.infrastructure\\repositories\\inmemoryeventlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F0A3CF-5F37-4C69-A949-7E47F6E3BDA6}|FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.infrastructure\\repositories\\inmemoryfoodtruckrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6F0A3CF-5F37-4C69-A949-7E47F6E3BDA6}|FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj|solutionrelative:foodtrack.infrastructure\\repositories\\inmemoryfoodtruckrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F0A3CF-5F37-4C69-A949-7E47F6E3BDA6}|FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.infrastructure\\repositories\\inmemoryorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6F0A3CF-5F37-4C69-A949-7E47F6E3BDA6}|FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj|solutionrelative:foodtrack.infrastructure\\repositories\\inmemoryorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.application\\interfaces\\ieventlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|solutionrelative:foodtrack.application\\interfaces\\ieventlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.application\\interfaces\\ifoodtruckrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|solutionrelative:foodtrack.application\\interfaces\\ifoodtruckrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.application\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|solutionrelative:foodtrack.application\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|solutionrelative:foodtrack.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.domain\\entities\\eventlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|solutionrelative:foodtrack.domain\\entities\\eventlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|solutionrelative:foodtrack.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.domain\\valueobjects\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|solutionrelative:foodtrack.domain\\valueobjects\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.domain\\entities\\foodtruck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|solutionrelative:foodtrack.domain\\entities\\foodtruck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BE8D03-EF54-4D03-8129-5E3211F2CAA7}|FoodTrack.Api1\\FoodTrack.Api1.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.api1\\foodtrack.api1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{52BE8D03-EF54-4D03-8129-5E3211F2CAA7}|FoodTrack.Api1\\FoodTrack.Api1.csproj|solutionrelative:foodtrack.api1\\foodtrack.api1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.domain\\foodtrack.domain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|solutionrelative:foodtrack.domain\\foodtrack.domain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.application\\foodtrack.application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|solutionrelative:foodtrack.application\\foodtrack.application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.application\\foodtrack.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|solutionrelative:foodtrack.application\\foodtrack.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA0E529-7258-460C-B4C2-D528BC00B628}|FoodTrack.Test\\FoodTrack.Test.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.test\\foodtrack.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DBA0E529-7258-460C-B4C2-D528BC00B628}|FoodTrack.Test\\FoodTrack.Test.csproj|solutionrelative:foodtrack.test\\foodtrack.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F0A3CF-5F37-4C69-A949-7E47F6E3BDA6}|FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.infrastructure\\foodtrack.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F6F0A3CF-5F37-4C69-A949-7E47F6E3BDA6}|FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj|solutionrelative:foodtrack.infrastructure\\foodtrack.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBA0E529-7258-460C-B4C2-D528BC00B628}|FoodTrack.Test\\FoodTrack.Test.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBA0E529-7258-460C-B4C2-D528BC00B628}|FoodTrack.Test\\FoodTrack.Test.csproj|solutionrelative:foodtrack.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6F0A3CF-5F37-4C69-A949-7E47F6E3BDA6}|FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6F0A3CF-5F37-4C69-A949-7E47F6E3BDA6}|FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj|solutionrelative:foodtrack.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20225370-142D-4880-8ACC-3D26B66E596F}|FoodTrack.Application\\FoodTrack.Application.csproj|solutionrelative:foodtrack.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|c:\\users\\david\\source\\repos\\foodtrack.solution\\foodtrack.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EED2E33-DFD1-429F-86B0-D98E783105A1}|FoodTrack.Domain\\FoodTrack.Domain.csproj|solutionrelative:foodtrack.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterOrderUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\UseCases\\RegisterOrderUseCase.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Application\\UseCases\\RegisterOrderUseCase.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\UseCases\\RegisterOrderUseCase.cs",
+              "RelativeToolTip": "FoodTrack.Application\\UseCases\\RegisterOrderUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:57:33.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateOrderStatusUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\UseCases\\UpdateOrderStatusUseCase.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Application\\UseCases\\UpdateOrderStatusUseCase.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\UseCases\\UpdateOrderStatusUseCase.cs",
+              "RelativeToolTip": "FoodTrack.Application\\UseCases\\UpdateOrderStatusUseCase.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:57:47.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListOrdersByFoodTruckUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\UseCases\\ListOrdersByFoodTruckUseCase.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Application\\UseCases\\ListOrdersByFoodTruckUseCase.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\UseCases\\ListOrdersByFoodTruckUseCase.cs",
+              "RelativeToolTip": "FoodTrack.Application\\UseCases\\ListOrdersByFoodTruckUseCase.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:57:58.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Api1\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Api1\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Api1\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "FoodTrack.Api1\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T01:01:09.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FoodTruckController.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Api1\\Controllers\\FoodTruckController.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Api1\\Controllers\\FoodTruckController.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Api1\\Controllers\\FoodTruckController.cs",
+              "RelativeToolTip": "FoodTrack.Api1\\Controllers\\FoodTruckController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T01:01:21.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InMemoryEventLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Infrastructure\\Repositories\\InMemoryEventLogRepository.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Infrastructure\\Repositories\\InMemoryEventLogRepository.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Infrastructure\\Repositories\\InMemoryEventLogRepository.cs",
+              "RelativeToolTip": "FoodTrack.Infrastructure\\Repositories\\InMemoryEventLogRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T01:00:18.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InMemoryFoodTruckRepository.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Infrastructure\\Repositories\\InMemoryFoodTruckRepository.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Infrastructure\\Repositories\\InMemoryFoodTruckRepository.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Infrastructure\\Repositories\\InMemoryFoodTruckRepository.cs",
+              "RelativeToolTip": "FoodTrack.Infrastructure\\Repositories\\InMemoryFoodTruckRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T01:00:04.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InMemoryOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Infrastructure\\Repositories\\InMemoryOrderRepository.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Infrastructure\\Repositories\\InMemoryOrderRepository.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Infrastructure\\Repositories\\InMemoryOrderRepository.cs",
+              "RelativeToolTip": "FoodTrack.Infrastructure\\Repositories\\InMemoryOrderRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:59:53.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEventLogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\Interfaces\\IEventLogRepository.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Application\\Interfaces\\IEventLogRepository.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\Interfaces\\IEventLogRepository.cs",
+              "RelativeToolTip": "FoodTrack.Application\\Interfaces\\IEventLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:59:03.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IFoodTruckRepository.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\Interfaces\\IFoodTruckRepository.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Application\\Interfaces\\IFoodTruckRepository.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\Interfaces\\IFoodTruckRepository.cs",
+              "RelativeToolTip": "FoodTrack.Application\\Interfaces\\IFoodTruckRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:58:52.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Application\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "FoodTrack.Application\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:58:39.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Domain\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "FoodTrack.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:55:55.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EventLog.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\Entities\\EventLog.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Domain\\Entities\\EventLog.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\Entities\\EventLog.cs",
+              "RelativeToolTip": "FoodTrack.Domain\\Entities\\EventLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:56:09.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Domain\\Enums\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "FoodTrack.Domain\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:56:24.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\ValueObjects\\Item.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Domain\\ValueObjects\\Item.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\ValueObjects\\Item.cs",
+              "RelativeToolTip": "FoodTrack.Domain\\ValueObjects\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:56:36.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FoodTruck.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\Entities\\FoodTruck.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Domain\\Entities\\FoodTruck.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\Entities\\FoodTruck.cs",
+              "RelativeToolTip": "FoodTrack.Domain\\Entities\\FoodTruck.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:55:41.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FoodTrack.Api1",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Api1\\FoodTrack.Api1.csproj",
+              "RelativeDocumentMoniker": "FoodTrack.Api1\\FoodTrack.Api1.csproj",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Api1\\FoodTrack.Api1.csproj",
+              "RelativeToolTip": "FoodTrack.Api1\\FoodTrack.Api1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T01:01:27.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FoodTrack.Domain",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\FoodTrack.Domain.csproj",
+              "RelativeDocumentMoniker": "FoodTrack.Domain\\FoodTrack.Domain.csproj",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\FoodTrack.Domain.csproj",
+              "RelativeToolTip": "FoodTrack.Domain\\FoodTrack.Domain.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T00:50:35.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FoodTrack.Application",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\FoodTrack.Application.csproj",
+              "RelativeDocumentMoniker": "FoodTrack.Application\\FoodTrack.Application.csproj",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\FoodTrack.Application.csproj",
+              "RelativeToolTip": "FoodTrack.Application\\FoodTrack.Application.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T00:50:14.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FoodTrack.Test",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Test\\FoodTrack.Test.csproj",
+              "RelativeDocumentMoniker": "FoodTrack.Test\\FoodTrack.Test.csproj",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Test\\FoodTrack.Test.csproj",
+              "RelativeToolTip": "FoodTrack.Test\\FoodTrack.Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T00:46:43.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FoodTrack.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj",
+              "RelativeToolTip": "FoodTrack.Infrastructure\\FoodTrack.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T00:45:41.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FoodTrack.Application",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\FoodTrack.Application.csproj",
+              "RelativeDocumentMoniker": "FoodTrack.Application\\FoodTrack.Application.csproj",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\FoodTrack.Application.csproj",
+              "RelativeToolTip": "FoodTrack.Application\\FoodTrack.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T00:45:04.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Test\\UnitTest1.cs",
+              "RelativeToolTip": "FoodTrack.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:44:46.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "FoodTrack.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:41:50.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Application\\Class1.cs",
+              "RelativeToolTip": "FoodTrack.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:41:27.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "FoodTrack.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\David\\source\\repos\\FoodTrack.Solution\\FoodTrack.Domain\\Class1.cs",
+              "RelativeToolTip": "FoodTrack.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:40:50.982Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
